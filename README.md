@@ -3,7 +3,17 @@
 [![Supported Java Version](https://img.shields.io/badge/Supported%20Java%20Version-11%2B-informational?style=for-the-badge)]()
 [![Sponsor](https://img.shields.io/static/v1?logo=GitHub&label=Sponsor&message=%E2%9D%A4&color=ff69b4&style=for-the-badge)](https://github.com/sponsors/marvinschramm)
 
-# Getting Started
+# JWT Auth Spring Boot Starter
+
+> [!IMPORTANT]
+> **This project is archived** in favour of [Spring Security’s OAuth2 Resource Server](https://docs.spring.io/spring-security/reference/servlet/oauth2/resource-server/jwt.html).
+
+## Getting started with 1.0.0
+
+Version 1.0.0 targets Spring Boot 2 and Spring MVC.
+This starter verifies a token when MVC resolves an `@Identity` argument.
+It does not protect routes without that argument or configure expected issuer
+and audience values.
 
 Add the following dependency to the build file
 
@@ -17,7 +27,7 @@ dependencies {
 
 #### Configuration
 
-Adding the issuer and the jwks path for the verification to the ```application.properties```
+Set the JWKS endpoint in `application.properties` for RS256 signature verification.
 
 ```properties
 hndrs.jwt.key-store-path=https://domain.auth0.com/.well-known/jwks.json
