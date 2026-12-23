@@ -7,7 +7,6 @@
 
 > [!IMPORTANT]
 > **This project is archived** in favour of [Spring Security’s OAuth2 Resource Server](https://docs.spring.io/spring-security/reference/servlet/oauth2/resource-server/jwt.html).
-> See the [migration guide](MIGRATION.md) to move JWT authentication to Spring Security while keeping `@Identity` in your controllers.
 
 ## Getting started with 1.0.0
 
